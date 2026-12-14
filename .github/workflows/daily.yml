@@ -10,7 +10,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: copilot-iq-radar-update
   cancel-in-progress: false
 jobs:
   update-and-publish:
@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Python
         uses: actions/setup-python@v5
         with:
@@ -35,11 +37,24 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data.json
-          if ! git diff --cached --quiet; then
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python update.py
+            git add data.json
+            if git diff --cached --quiet; then
+              echo 'data.json is unchanged'
+              exit 0
+            fi
             git commit -m 'Update Copilot IQ news'
-            git push
-          fi
+            if git push origin main; then
+              exit 0
+            fi
+            echo "Push rejected on attempt ${attempt}; retrying with the latest main"
+            sleep 10
+          done
+          echo 'Unable to push after 5 attempts'
+          exit 1
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
