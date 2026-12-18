@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-17T11:43:57.971293+00:00",
+  "updated": "2026-12-18T11:25:00.878168+00:00",
   "items": [
+    {
+      "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+      "description": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.3 Astra to that lineup. Astra is available in Copilot Cowork, Word, Excel, PowerPoint, and Copilot Studio so people can use it where they already work, from responding to a client RFP to running the quarterly revenue forecast. As organizations delegate more work to AI, the quality of the result depends on both the model and the context it has. Work IQ grounds Astra in your files, meetings, chats, and business data, so it reasons over your actual work, not ",
+      "date": "2026-12-17T22:24:10+00:00",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+      "source": "Microsoft Copilot Blog",
+      "topics": [
+        "Work IQ",
+        "Frontier",
+        "Copilot"
+      ],
+      "release": "",
+      "stage": "Onbekend",
+      "important": true
+    },
+    {
+      "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+      "title": "Now available: Work IQ context enhancements for agents",
+      "description": "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI. A single document can hold scanned pages, tables, charts and dense detail, and the more complex it is, the harder it is for AI to find what matters, which shows up in the speed and quality of your answers. That's why Microsoft Copilot – including Chat, Cowork, and Autopilot – integrated deeper content intelligence in Work IQ to understand and infer the meaning of your files. And now we're opening it up beyond the Copilot app. At Microsoft Ignite, we announced we’d bring these capabilit",
+      "date": "2026-12-17T17:00:00+00:00",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+      "source": "Microsoft Copilot Blog",
+      "topics": [
+        "Work IQ",
+        "Agents",
+        "Copilot"
+      ],
+      "release": "",
+      "stage": "Onbekend",
+      "important": true
+    },
     {
       "id": "m365:583238",
       "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
