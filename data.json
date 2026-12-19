@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-18T11:25:00.878168+00:00",
+  "updated": "2026-12-19T10:50:15.568851+00:00",
   "items": [
+    {
+      "id": "m365:583236",
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "description": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license. Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release. This change a",
+      "date": "2026-12-18T23:15:16.830854+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-02",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": true
+    },
+    {
+      "id": "m365:583361",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
+      "date": "2026-12-18T23:15:16.830854+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
     {
       "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
       "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
