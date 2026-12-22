@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-21T13:05:35.684080+00:00",
+  "updated": "2026-12-22T12:45:24.346409+00:00",
   "items": [
+    {
+      "id": "m365:566523",
+      "title": "Microsoft Teams: Facilitator follow-up mode",
+      "description": "Chat naturally with Facilitator without tagging it each time.",
+      "date": "2026-12-22T00:09:31.073350+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-04",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:583099",
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "description": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
+      "date": "2026-12-22T00:03:26.618691+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+      "title": "How we're building a better Copilot for legal work",
+      "description": "Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answering questions about a contract, drafting from a template or precedent, making requested edits and reviewing an agreement against a company playbook. That is a step beyond general productivity help, and it raises the bar for quality. A lawyer cannot use an answer they cannot check. The facts must be accurate, citations must point to the right clauses, and a redline must change exactly what was asked and nothing else. General-purpose quality measures do not",
+      "date": "2026-12-21T17:08:09+00:00",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+      "source": "Microsoft Copilot Blog",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "",
+      "stage": "Onbekend",
+      "important": false
+    },
     {
       "id": "m365:583236",
       "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
@@ -1568,21 +1612,6 @@
       "release": "2026-07",
       "status": "Launched",
       "stage": "Beschikbaar",
-      "important": false
-    },
-    {
-      "id": "m365:566523",
-      "title": "Microsoft Teams: Facilitator follow-up mode",
-      "description": "Chat naturally with Facilitator without tagging it each time.",
-      "date": "2026-11-20T23:20:27.871175+00:00",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
-      "source": "Microsoft Copilot Roadmap",
-      "topics": [
-        "Copilot"
-      ],
-      "release": "2027-01",
-      "status": "In development",
-      "stage": "Aangekondigd",
       "important": false
     },
     {
