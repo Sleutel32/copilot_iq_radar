@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-22T12:45:24.346409+00:00",
+  "updated": "2026-12-23T12:24:15.944283+00:00",
   "items": [
+    {
+      "id": "m365:577899",
+      "title": "Dynamics 365 Sales: Customer Context",
+      "description": "Sellers and service reps lose time piecing together a customer picture from tabs, records, and reports, and still miss the signals that matter. Account and Contact 360 delivers one AI-powered view of every account and contact, with relationship, engagement, and opportunity insights and recommended next steps. It works wherever people work: in Dynamics 365 Sales and Customer Service, and in Microsoft 365 through the Sales and Service agents and Cowork. Admins tailor insights to their own data and terminology, with no custom code. This item is no longer accurate and will be removed from the roadmap. We apologize for the inconvenience.",
+      "date": "2026-12-23T00:21:18.459777+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577899",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Agents"
+      ],
+      "release": "2027-01",
+      "status": "Cancelled",
+      "stage": "Onbekend",
+      "important": false
+    },
+    {
+      "id": "m365:583635",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "description": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search",
+      "date": "2026-12-23T00:15:15.845918+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:583886",
+      "title": "SharePoint: AI-powered workflows",
+      "description": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits.",
+      "date": "2026-12-23T00:15:15.845918+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:578859",
+      "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
+      "description": "Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review the entire call",
+      "date": "2026-12-23T00:12:27.863694+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578859",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Agents",
+        "Copilot"
+      ],
+      "release": "2026-12",
+      "status": "Launched",
+      "stage": "Beschikbaar",
+      "important": false
+    },
+    {
+      "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239",
+      "title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot",
+      "description": "Different work calls for different models. That's why we bring models from multiple providers into Microsoft Copilot, so you can match the model to the task. Today, we're adding Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 to that lineup. Opus 5.6 and Sonnet 5.6 are rolling out to Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel, and PowerPoint, so you can put them to work where your work already happens, from building next year's budget plan to preparing month-end close reports. But the model is only half the equation. As organizations hand more work to AI, the quality of the result depends on the context the model can draw on. Work IQ connects Opus 5.6 and Sonnet 5.6 to your ",
+      "date": "2026-12-22T21:37:08+00:00",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239",
+      "source": "Microsoft Copilot Blog",
+      "topics": [
+        "Work IQ",
+        "Copilot"
+      ],
+      "release": "",
+      "stage": "Onbekend",
+      "important": true
+    },
     {
       "id": "m365:566523",
       "title": "Microsoft Teams: Facilitator follow-up mode",
@@ -908,22 +984,6 @@
       "important": false
     },
     {
-      "id": "m365:578859",
-      "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
-      "description": "Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review the entire call",
-      "date": "2026-12-08T00:18:46.911314+00:00",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578859",
-      "source": "Microsoft Copilot Roadmap",
-      "topics": [
-        "Agents",
-        "Copilot"
-      ],
-      "release": "2026-12",
-      "status": "Rolling out",
-      "stage": "Beschikbaar",
-      "important": false
-    },
-    {
       "id": "Microsoft Copilot Blog:https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/copilot-that-understands-your-organization-introducing-people/ba-p/4573356",
       "title": "Copilot that understands your organization: Introducing people and org context in Work IQ",
       "description": "Every organization runs on its people—who they are, how teams are structured, what skills they bring, and how work flows between them. Yet when people ask AI about their organization, the answers can fall short when relying on generic knowledge or an incomplete view from limited people data quality and context. This year at Microsoft Ignite, we're excited to share how people and org context in Work IQ can enable richer Copilot and Cowork experiences. This Work IQ context gives employees, leaders, and HR professionals a governed understanding of people, teams, and organizations. Customers will get more accurate and useful org-related answers enabled by authoritative org data and the business ",
@@ -1809,21 +1869,6 @@
         "Copilot"
       ],
       "release": "2027-12",
-      "status": "In development",
-      "stage": "Aangekondigd",
-      "important": false
-    },
-    {
-      "id": "m365:577899",
-      "title": "Dynamics 365 Sales: Customer Context",
-      "description": "Sellers and service reps lose time piecing together a customer picture from tabs, records, and reports, and still miss the signals that matter. Account and Contact 360 delivers one AI-powered view of every account and contact, with relationship, engagement, and opportunity insights and recommended next steps. It works wherever people work: in Dynamics 365 Sales and Customer Service, and in Microsoft 365 through the Sales and Service agents and Cowork. Admins tailor insights to their own data and terminology, with no custom code.",
-      "date": "2026-11-17T22:45:29.907242+00:00",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577899",
-      "source": "Microsoft Copilot Roadmap",
-      "topics": [
-        "Agents"
-      ],
-      "release": "2027-01",
       "status": "In development",
       "stage": "Aangekondigd",
       "important": false
