@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-28T14:26:31.127352+00:00",
+  "updated": "2026-12-29T13:37:19.236079+00:00",
   "items": [
+    {
+      "id": "m365:583878",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC",
+      "description": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.",
+      "date": "2026-12-29T00:15:13.002279+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:583879",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+      "description": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.",
+      "date": "2026-12-29T00:15:13.002279+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-02",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:583880",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+      "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+      "date": "2026-12-29T00:15:13.002279+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-01",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:583881",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+      "date": "2026-12-29T00:15:13.002279+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-02",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:582581",
+      "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+      "description": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and OpenCode . By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows. What's new AI-assisted flow authoring : Create desktop flows from natural language instructions, reducing the need to manually configure individual actions. Troubleshooting and maintenance: Use AI coding assistant",
+      "date": "2026-12-29T00:04:11.002684+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Copilot"
+      ],
+      "release": "2027-03",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": true
+    },
     {
       "id": "m365:577899",
       "title": "Dynamics 365 Sales: Customer Context",
