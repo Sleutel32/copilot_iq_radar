@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-29T13:37:19.236079+00:00",
+  "updated": "2026-12-30T12:54:15.758879+00:00",
   "items": [
+    {
+      "id": "m365:583883",
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "description": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving.",
+      "date": "2026-12-30T00:00:14.607645+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Agents",
+        "Copilot"
+      ],
+      "release": "2027-02",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
+    {
+      "id": "m365:576285",
+      "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
+      "description": "Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience. This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity. Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits. Availability Field Value Release Channel Weekly Version 2612.2 Applies to Model-driven apps Feature Scope Admins or makers",
+      "date": "2026-12-29T23:57:46.714612+00:00",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576285",
+      "source": "Microsoft Copilot Roadmap",
+      "topics": [
+        "Agents"
+      ],
+      "release": "2027-02",
+      "status": "In development",
+      "stage": "Aangekondigd",
+      "important": false
+    },
     {
       "id": "m365:583878",
       "title": "Copilot Studio: Service principal owner for workflows in GCC",
@@ -1794,21 +1825,6 @@
       "status": "In development",
       "stage": "Aangekondigd",
       "important": true
-    },
-    {
-      "id": "m365:576285",
-      "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
-      "description": "Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience. This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity. Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits. Availability Field Value Release Channel Not applicable Applies to Model-driven apps Feature Scope Admins or makers",
-      "date": "2026-11-19T23:44:17.401830+00:00",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576285",
-      "source": "Microsoft Copilot Roadmap",
-      "topics": [
-        "Agents"
-      ],
-      "release": "2027-03",
-      "status": "In development",
-      "stage": "Aangekondigd",
-      "important": false
     },
     {
       "id": "m365:580863",
